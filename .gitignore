@@ -1,0 +1,11 @@
+# Runtime state
+.state.json
+
+# Claude working files
+.claude/
+
+# OS
+.DS_Store
+
+# Working notes
+TODO.md

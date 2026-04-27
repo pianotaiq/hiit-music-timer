@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "exercise_duration": 45,
+    "rest_duration": 15,
+    "countdown_duration": 3,
+    "tts_voice": "Samantha",
+    "tts_rate": 1.0,
+    "volume_exercise": 0.8,
+    "volume_rest": 1.0,
+    "volume_countdown": 0.4,
+    "crossfade_duration": 5,
+    "music_mode": "random"
+  },
+  "exercise_sets": [
+    {
+      "name": "Hard (Short)",
+      "exercise_duration": 20,
+      "rest_duration": 10,
+      "exercises": [
+        "Jumping Jacks",
+        "Side Plank Rotation",
+        "Burpees",
+        "Commandos",
+        "Half Burpees",
+        "Crossover Reverse Ranges",
+        "Jump Squats",
+        "Opposite Arm & Leg Raises",
+        "Knee Push Ups",
+        "Speed Skater"
+      ]
+    },
+    {
+      "name": "Standard",
+      "exercise_duration": 45,
+      "rest_duration": 15,
+      "exercises": [
+        "Jumping Jack Punch",
+        "Inch Worm + Shoulder Tap",
+        "Ab Bike",
+        "Burpee Squat",
+        "Single Leg Raise",
+        "High Knee Tap",
+        "Mountain Climber",
+        "Reverse Lunge Knee Raise Clap",
+        "Plank Punch",
+        "Squat Pulse"
+      ]
+    }
+  ]
+}

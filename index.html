@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIIT Music Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app" class="state-loading">
+
+  <!-- Orb layer for REST animation -->
+  <div id="orbs"></div>
+
+  <!-- ── IDLE ──────────────────────────────────────────────────────────── -->
+  <section id="screen-idle" class="screen hidden">
+    <h1 class="app-title">HIIT Music Timer</h1>
+
+    <div class="card" id="card-set">
+      <div class="card-top">
+        <span class="card-label">Workout</span>
+        <select id="select-set"></select>
+      </div>
+      <div class="card-detail" id="set-detail"></div>
+    </div>
+
+    <div class="card" id="card-music">
+      <div class="card-top">
+        <span class="card-label">Music</span>
+        <button class="btn-text" id="btn-add-folder">+ Add Folder</button>
+      </div>
+      <div id="music-sources"></div>
+      <div id="music-scroll-hint"></div>
+    </div>
+
+    <p class="music-note">
+      When adding a folder, Chrome will ask to "view and copy" files.
+      "Copy" means reading into memory for playback only — nothing is uploaded or saved anywhere.
+    </p>
+
+    <button class="btn-primary" id="btn-start" disabled>Loading...</button>
+  </section>
+
+  <!-- ── WORKOUT ───────────────────────────────────────────────────────── -->
+  <section id="screen-workout" class="screen hidden">
+    <div id="workout-counter"></div>
+    <div id="workout-name"></div>
+    <div id="workout-label"></div>
+    <div id="workout-time">--</div>
+    <div id="progress-container">
+      <div id="progress-fill"></div>
+    </div>
+    <div class="workout-buttons">
+      <button class="btn-secondary" id="btn-pause">Pause</button>
+      <button class="btn-secondary" id="btn-stop">Stop</button>
+    </div>
+  </section>
+
+  <!-- ── COMPLETE ──────────────────────────────────────────────────────── -->
+  <section id="screen-complete" class="screen hidden">
+    <div class="complete-icon">✓</div>
+    <h2>Workout Complete!</h2>
+    <button class="btn-primary" id="btn-again">Start Again</button>
+  </section>
+
+  <!-- Settings gear (always visible) -->
+  <button class="btn-icon" id="btn-settings" title="Settings">⚙</button>
+
+</div>
+
+<!-- ── Settings modal ──────────────────────────────────────────────────── -->
+<div id="modal-settings" class="modal hidden">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Exercises</h2>
+      <button class="btn-icon" id="btn-close-settings" style="position:static;width:32px;height:32px;font-size:1rem;">✕</button>
+    </div>
+    <div id="tab-exercises">
+      <!-- rendered by renderExerciseEditor() -->
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
